@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container{
+            display:flex;
+            gap:20px;
+        }
+.box {
+    width: 100px;
+    height: 100px;
+    background-color: violet;
+    color: aliceblue;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.rainbow{
+    width:300px;
+    height:150px;
+    background:linear-gradient(to bottom,red,orange,yellow,green,blue,violet);
+    border-radius:150px 150px 0 0;
+}
+.archery{
+    width:300px;
+    height:300px;
+    background:radial-gradient(rgb(236, 75, 38),orange,rgb(24, 24, 9),green,rgb(41, 144, 175),rgb(149, 125, 149));
+    border-radius:50%;
+}   
+    </style>
+</head>
+<body>
+    <h2>Meadia Query</h2>
+    <br>
+
+    
+   <div class="container">
+       <div class="box">box1</div>
+       <div class="box">box2</div>
+       <div class="box">box3</div>
+       <div class="box">box4</div>
+       <div class="box">box5</div>
+       <div class="box">box6</div>
+   </div>
+   <br>
+   <h2>Rainbow</h2>
+   <div class="rainbow"></div>
+   <br>
+   <h2>Archery</h2>
+   <div class="archery"></div>
+
+</body>
+</html>
